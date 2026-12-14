@@ -1,0 +1,7 @@
+{
+ "key.category.simplesort.main": "Простая сортировка",
+ "key.simplesort.sort": "Сортировать контейнер",
+ "simplesort.button.tooltip": "Сортировать",
+ "simplesort.button.deposit": "Быстро переложить",
+ "simplesort.button.deposit.tooltip": "Переложить предметы, которые уже есть в этом контейнере"
+}

@@ -1,0 +1,13 @@
+{
+ "schemaVersion": 1,
+ "id": "simplesort",
+ "version": "${version}",
+ "name": "Simple Sort by NephWolf",
+ "description": "Sort containers and the player inventory with a key or a button. Works on vanilla servers.",
+ "authors": ["NephWolf"],
+ "license": "GPL-3.0-or-later",
+ "environment": "client",
+ "entrypoints": { "client": ["dev.nephwolf.simplesort.SimpleSortClient"] },
+ "mixins": [ { "config": "simplesort.client.mixins.json", "environment": "client" } ],
+ "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.4", "java": ">=25", "fabric-api": "*" }
+}

@@ -1,0 +1,7 @@
+{
+ "key.category.simplesort.main": "Simple Sort",
+ "key.simplesort.sort": "Sort container",
+ "simplesort.button.tooltip": "Sort",
+ "simplesort.button.deposit": "Quick deposit",
+ "simplesort.button.deposit.tooltip": "Move items that are already in this container"
+}
